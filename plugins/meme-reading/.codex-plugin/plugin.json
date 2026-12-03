@@ -1,0 +1,12 @@
+{
+  "name": "meme-reading",
+  "version": "0.1.0",
+  "description": "今北産業からソース確認まで、情報の洪水を乗り切る4スキル。",
+  "author": {
+    "name": "今北商店街"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "読む・調べる"
+  }
+}

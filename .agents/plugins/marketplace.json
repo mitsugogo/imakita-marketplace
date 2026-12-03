@@ -1,0 +1,44 @@
+{
+  "name": "imakita-marketplace",
+  "interface": {
+    "displayName": "今北商店街"
+  },
+  "plugins": [
+    {
+      "name": "meme-reading",
+      "source": {
+        "source": "local",
+        "path": "./plugins/meme-reading"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "meme-developer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/meme-developer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "meme-writing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/meme-writing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "imakita-marketplace",
+  "owner": {
+    "name": "今北商店街"
+  },
+  "description": "古のネットミームを日常の作業に使えるスキルとして配布する。",
+  "plugins": [
+    {
+      "name": "meme-reading",
+      "source": "./plugins/meme-reading",
+      "description": "今北産業からソース確認まで、情報の洪水を乗り切る4スキル。"
+    },
+    {
+      "name": "meme-developer",
+      "source": "./plugins/meme-developer",
+      "description": "次スレ、重複チェック、実行前点検。開発で使える5スキル。"
+    },
+    {
+      "name": "meme-writing",
+      "source": "./plugins/meme-writing",
+      "description": "角を取る、報告を整える。言い回しは古くても使いやすい4スキル。"
+    }
+  ]
+}
