@@ -11,7 +11,7 @@ cod={"name":base,"interface":{"displayName":"今北商店街"},"plugins":[]}
 cla={"name":base,"owner":{"name":"今北商店街"},"description":"古のネットミームを日常の作業に使えるスキルとして配布する。","plugins":[]}
 for p in packs:
  pid=p['id']; local='./plugins/'+pid; folder='plugins/'+pid
- m={"name":pid,"version":"0.1.0","description":p['desc'],"author":{"name":"今北商店街"}}
+ m={"name":pid,"version":"0.2.0","description":p['desc'],"author":{"name":"今北商店街"}}
  j(folder+'/plugin.json',{"$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",**m})
  j(folder+'/.codex-plugin/plugin.json',{**m,"skills":"./skills/","interface":{"displayName":p['name']}})
  j(folder+'/.claude-plugin/plugin.json',m)
@@ -53,6 +53,12 @@ claude plugin install meme-writing@imakita-marketplace
 新しいセッションで `/meme-reading:imakita-sangyo` などを実行。全部入れる必要はありません。
 
 [公式手順](https://code.claude.com/docs/en/plugins/install#add-a-marketplace)
+
+## スキルの使い分け
+
+- `今北産業` はラベルなしの短い3行。1行につき要点は1つだけで、情報が足りなければ無理に3行にしません。
+- 1点だけ掘り下げるなら `kwsk`、出典を確かめるなら `ソースはよ`、別のチャットへ引き継ぐなら `このスレッドは1000を超えました`。
+- ミームの用法は [ニコニコ大百科「今北産業」](https://dic.nicovideo.jp/a/今北産業)、[「kwsk」](https://dic.nicovideo.jp/a/kwsk)、[「ぬるぽ」](https://dic.nicovideo.jp/a/ぬるぽ) などを参考にしています。[『エルシャダイ』公式](https://elshaddai.jp/)と[講談社の『MMR』紹介](https://news.kodansha.co.jp/comics/20160316_c01)も参照。スキルの用途は仕事向けにアレンジしています。
 
 ## 構成・追加方法
 

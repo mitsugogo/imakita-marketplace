@@ -4,73 +4,76 @@
 :root{color-scheme:dark;--bg:#0d1524;--panel:#152137;--ink:#f1f6ff;--muted:#b7c8e5;--lime:#d6fa80;--wire:#344865;--signal:#ffae9c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}a{color:var(--lime)}.shell{max-width:1090px;margin:auto;padding:0 26px}.mast{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--wire);padding:1.1rem 0}.brand,strong,.eyebrow,.kicker,kbd,code{font-family:ui-monospace,Consolas,monospace}.brand{font-weight:750;letter-spacing:.09em;color:var(--lime);text-decoration:none}.badge{font-size:.84rem;color:var(--muted)}.hero{display:grid;grid-template-columns:1.4fr .72fr;gap:2rem;padding:clamp(3rem,8vw,6.5rem) 0 3rem;align-items:end}.eyebrow{color:var(--lime);letter-spacing:.14em;font-size:.86rem;margin:0 0 .8rem}h1{font-size:clamp(2.8rem,7vw,5.7rem);letter-spacing:-.075em;line-height:1.04;margin:0}h1 em{font-style:normal;color:var(--lime)}.dek{max-width:35rem;color:var(--muted);font-size:1.08rem;margin:1.35rem 0 1.7rem}.signal{margin:0;background:var(--panel);border:1px solid var(--wire);border-top:3px solid var(--signal);border-radius:.7rem;padding:1.15rem 1.25rem;box-shadow:8px 8px 0 #091121}.signal val{display:block}.signal p{margin:.25rem 0;color:var(--muted);font-size:.92rem}.signal strong{color:var(--signal);font-size:.83rem;letter-spacing:.08em}.download{display:inline-block;color:#152010;background:var(--lime);text-decoration:none;font-weight:800;padding:.68rem 1rem;border-radius:.4rem}.local-note{font-size:.94rem;color:var(--muted)}section.main{border-top:1px solid var(--wire);padding:2rem 0}.hdr{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}h2{font-size:1.85rem;margin:0;letter-spacing:-.03em}.controls{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin:1rem 0 .5rem}.f{border:1px solid var(--wire);border-radius:.5rem;background:var(--panel);color:var(--ink);font:inherit;padding:.45rem .78rem;cursor:pointer}.f[aria-pressed=true]{background:var(--lime);color:#152010;border-color:var(--lime);font-weight:700}input{border:1px solid var(--wire);border-radius:.48rem;background:var(--panel);color:var(--ink);font:inherit;padding:.55rem .75rem;max-width:100%;width:20rem}input::placeholder{color:var(--muted)}:focus-visible{outline:2px solid var(--signal);outline-offset:3px}.meta{font-size:.9rem;color:var(--muted);min-height:1.7rem;margin:.5rem 0 1.25rem}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;align-items:start}.skill{min-width:0;background:var(--panel);border:1px solid var(--wire);border-radius:.68rem;padding:1rem;overflow:hidden}.skill[hidden]{display:none}.kicker{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.35rem;color:var(--lime);font-size:.79rem}.kicker code{font-size:.74rem;color:var(--muted);overflow-wrap:anywhere}h3{margin:.7rem 0 .35rem;line-height:1.35;font-size:1.25rem}.skill p{color:var(--muted);margin:.35rem 0 .8rem;font-size:.94rem}summary{color:var(--lime);cursor:pointer;font-size:.94rem;margin:.3rem 0}details p{margin:.6rem 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#0d1729;border-radius:.35rem;padding:.65rem;font-size:.85rem;color:var(--ink)}.invoke{overflow-wrap:anywhere;font-size:.8rem}.cardfoot{margin-top:.75rem;padding-top:.7rem;border-top:1px solid var(--wire);display:flex;align-items:center;gap:.7rem;justify-content:space-between}.example{font-size:.84rem;color:var(--muted)}.copy{padding:.38rem .52rem;border:1px solid var(--wire);background:var(--bg);color:var(--ink);border-radius:.35rem;white-space:nowrap;cursor:pointer;font-size:.83rem}.copy:hover{border-color:var(--lime)}.foot{padding:1.5rem 0 2.7rem;border-top:1px solid var(--wire);color:var(--muted);font-size:.95rem}.foot p{margin:.4rem 0}.foot code{overflow-wrap:anywhere}.sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr;gap:1.6rem}.signal{max-width:26rem}}@media(max-width:530px){.shell{padding:0 17px}.grid{grid-template-columns:1fr}.hero{padding-top:2.9rem}.badge{font-size:.73rem}.controls button,.copy{min-height:44px}.hdr{align-items:start}}
 </style></head>
 <body><div class="shell"><header class="mast"><a class="brand" href="#top">◆ IMAKITA MARKET</a><span class="badge">Codex / Claude Code · v0.1.0</span></header><main id="top"><section class="hero"><div><p class="eyebrow">古のインターネット × AGENT SKILLS</p><h1>今北<em>商店街</em></h1><p class="dek">昔のネットの合言葉が、現代の作業のショートカットに。「今北産業」から「このスレッドは1000を超えました」まで、13のスキルを3つのパックに。</p><p class="local-note">同梱の README に、クライアントごとの導入手順があります。</p></div><aside class="signal" aria-label="今北産業の出力例"><strong>今北産業 / OUTPUT</strong><p>現状：読むものが多い。</p><p>決定：3行にする。</p><p>次：気になった行だけ kwsk。</p></aside></section>
-<section class="main" aria-labelledby="catalog-title"><div class="hdr"><h2 id="catalog-title">スキルを探す</h2><label><span class="sr">スキルを検索</span><input id="search" type="search" placeholder="ミーム名・用途で検索"></label></div><div class="controls" aria-label="パックを絞り込む"><button class="f" type="button" data-filter="all" aria-pressed="true">すべて</button><button class="f" type="button" data-filter="meme-reading" aria-pressed="false">読む・調べる</button><button class="f" type="button" data-filter="meme-developer" aria-pressed="false">開発・引き継ぐ</button><button class="f" type="button" data-filter="meme-writing" aria-pressed="false">書く・整理する</button></div><p class="meta" id="count" role="status">13件のスキル</p><div class="grid" id="grid"><article class="skill" data-pack="meme-reading" data-search="imakita-sangyo 今北産業 長いスレ・議事録の要点を、現状／決定／次の一手の3行に圧縮。 読む・調べる meme-reading このスレ、今北産業で">
+<section class="main" aria-labelledby="catalog-title"><div class="hdr"><h2 id="catalog-title">スキルを探す</h2><label><span class="sr">スキルを検索</span><input id="search" type="search" placeholder="ミーム名・用途で検索"></label></div><div class="controls" aria-label="パックを絞り込む"><button class="f" type="button" data-filter="all" aria-pressed="true">すべて</button><button class="f" type="button" data-filter="meme-reading" aria-pressed="false">読む・調べる</button><button class="f" type="button" data-filter="meme-developer" aria-pressed="false">開発・引き継ぐ</button><button class="f" type="button" data-filter="meme-writing" aria-pressed="false">書く・整理する</button></div><p class="meta" id="count" role="status">13件のスキル</p><div class="grid" id="grid"><article class="skill" data-pack="meme-reading" data-search="imakita-sangyo 今北産業 途中参加の人が、ここまでの流れをひと目でつかめる短い3行。 読む・調べる meme-reading この障害対応スレ、今北産業で。検索が遅い。検索方式は据え置きで、次に取得処理を計測する。">
 <div class="kicker"><span>01 / 読む・調べる</span><code>imakita-sangyo</code></div>
-<h3>今北産業</h3><p>長いスレ・議事録の要点を、現状／決定／次の一手の3行に圧縮。</p>
-<details><summary>使い方を見る</summary><p>対象を読んで最新の確定事項を優先する。ちょうど3行で `現状：` `決定：` `次：` を各1行。担当や期限は根拠があるときだけ。決定がなければ「未決定」、範囲が不明なら「提示範囲では不明」。前置き・4行目を足さない。</p><pre>現状：検索の遅延を再現。
-決定：既存の検索方式は維持。
-次：ログを比較して遅い処理を特定。</pre><div class="invoke"><kbd>/meme-reading:imakita-sangyo</kbd></div></details>
-<div class="cardfoot"><span class="example">このスレ、今北産業で</span><button class="copy" type="button" data-copy="このスレ、今北産業で">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-reading" data-search="kwsk kwsk 気になった1点だけ、根拠と具体例つきで深掘り。 読む・調べる meme-reading 2行目の決定についてkwsk">
+<h3>今北産業</h3><p>途中参加の人が、ここまでの流れをひと目でつかめる短い3行。</p>
+<details><summary>使い方を見る</summary><p>途中から来た人に、話の核心だけを伝える。既定はちょうど3行、1行1事実・1短文、各行25字以内を目安にし、固有名詞や重要な期限だけは切らない。最重要点を1行目に置き、残りは流れが分かる順に並べる。「現状／決定／次」などの固定ラベル、箇条書き記号、前置き、総括、補足、提案は足さない。決定や次の行動がなければ「未決定」で埋めず、他の重要な事実を選ぶ。根拠のある要点が3つに満たなければ水増しせず1〜2行。資料が複数あって対象を決められないときだけ、どれか短く聞く。「もっと詳しく」など明示された場合だけ制約を外す。</p><pre>検索が遅い。
+検索方式は変えない。
+次は取得処理を計測する。</pre><div class="invoke"><kbd>/meme-reading:imakita-sangyo</kbd></div></details>
+<div class="cardfoot"><span class="example">この障害対応スレ、今北産業で。検索が遅い。検索方式は据え置きで、次に取得処理を計測する。</span><button class="copy" type="button" data-copy="この障害対応スレ、今北産業で。検索が遅い。検索方式は据え置きで、次に取得処理を計測する。">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-reading" data-search="kwsk kwsk 「詳しく」を向けられた1点だけ、理由か具体例を足す。 読む・調べる meme-reading 検索方式は据え置きって、そこkwsk。ログでは初回のデータ取得に時間がかかってる。">
 <div class="kicker"><span>01 / 読む・調べる</span><code>kwsk</code></div>
-<h3>kwsk</h3><p>気になった1点だけ、根拠と具体例つきで深掘り。</p>
-<details><summary>使い方を見る</summary><p>直前の返答から参照先を解決する。何を指すか複数なら明示するか短く聞く。`要点→理由→具体例→未確認` のうち必要な項目だけ。関係ない論点は広げない。</p><pre>要点：検索方式は維持。理由：遅いのは検索全体ではなく初回のデータ取得だから。未確認：取得のどの工程が遅いか。</pre><div class="invoke"><kbd>/meme-reading:kwsk</kbd></div></details>
-<div class="cardfoot"><span class="example">2行目の決定についてkwsk</span><button class="copy" type="button" data-copy="2行目の決定についてkwsk">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-reading" data-search="source-hayo ソースはよ 主張を分け、一次情報・二次情報・未確認を見分ける。 読む・調べる meme-reading この3つの主張、ソースはよ">
+<h3>kwsk</h3><p>「詳しく」を向けられた1点だけ、理由か具体例を足す。</p>
+<details><summary>使い方を見る</summary><p>直前の会話から指している語句を特定し、答えを先に出す。元の要約は繰り返さず、必要な理由・根拠・具体例だけを足す。既定は1〜3文、深さを指定されたらそれに合わせる。不明な根拠は補わない。指し先が複数あって答えが変わる場合だけ短く聞く。</p><pre>遅いのは検索そのものではなく初回のデータ取得だから。先に取得時間を測れば、検索方式を変える必要があるか判断できる。</pre><div class="invoke"><kbd>/meme-reading:kwsk</kbd></div></details>
+<div class="cardfoot"><span class="example">検索方式は据え置きって、そこkwsk。ログでは初回のデータ取得に時間がかかってる。</span><button class="copy" type="button" data-copy="検索方式は据え置きって、そこkwsk。ログでは初回のデータ取得に時間がかかってる。">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-reading" data-search="source-hayo ソースはよ 主張の裏付けに使える原資料と、確認できた範囲を示す。 読む・調べる meme-reading codexでgithubのowner/repoを指定してマーケットプレイスを追加できるって本当？ ソースはよ">
 <div class="kicker"><span>01 / 読む・調べる</span><code>source-hayo</code></div>
-<h3>ソースはよ</h3><p>主張を分け、一次情報・二次情報・未確認を見分ける。</p>
-<details><summary>使い方を見る</summary><p>重要な主張を分割。提供資料を優先し、利用でき、許可された場合は公式文書や原資料を探す。各主張を `一次資料で確認／二次情報のみ／未確認` で示し、出典リンクと根拠の範囲を添える。検索できない場合はそう書く。スニペットや存在しないリンクで裏付けない。</p><pre>「互換性あり」：一次資料で確認（公式の対応表）。「すべて高速化する」：未確認（条件別の測定値がない）。</pre><div class="invoke"><kbd>/meme-reading:source-hayo</kbd></div></details>
-<div class="cardfoot"><span class="example">この3つの主張、ソースはよ</span><button class="copy" type="button" data-copy="この3つの主張、ソースはよ">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-reading" data-search="nandatte な、なんだってー!? 差分から、自分に影響する変更だけを抽出。 読む・調べる meme-reading このリリースノート、な、なんだってー!?">
+<h3>ソースはよ</h3><p>主張の裏付けに使える原資料と、確認できた範囲を示す。</p>
+<details><summary>使い方を見る</summary><p>対象の主張ごとに、原資料か公式文書の該当箇所を開いて確かめる。1件につき原則1〜2行で、リンクと何が裏付けられるかを書く。一次資料がなければ二次情報だけだと明示する。資料が主張と食い違うなら、未確認と混同せず相違点を示す。検索結果の見出しだけで確認済みにしない。出典や引用を作らない。</p><pre>確認できる。[Codex公式手順](https://developers.openai.com/plugins/build/plugins#add-a-marketplace-from-the-cli) に `owner/repo` の指定例がある。</pre><div class="invoke"><kbd>/meme-reading:source-hayo</kbd></div></details>
+<div class="cardfoot"><span class="example">CodexでGitHubのowner/repoを指定してマーケットプレイスを追加できるって本当？ ソースはよ</span><button class="copy" type="button" data-copy="CodexでGitHubのowner/repoを指定してマーケットプレイスを追加できるって本当？ ソースはよ">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-reading" data-search="nandatte な、なんだってー!? 差分から、思わず二度見する変更とその実害を拾う。 読む・調べる meme-reading リリースノートに「旧設定名を削除」とある。このプロジェクトでも使ってる。な、なんだってー!?">
 <div class="kicker"><span>01 / 読む・調べる</span><code>nandatte</code></div>
-<h3>な、なんだってー!?</h3><p>差分から、自分に影響する変更だけを抽出。</p>
-<details><summary>使い方を見る</summary><p>新旧資料と、対象のプロジェクト・利用条件を照合。`変更／影響／必要なら次の一手` を最大3件。対象不明なら影響を断定しない。確実に影響がなければ「特になし」のみ。通知の送信や設定追加はしない。</p><pre>変更：旧設定名が削除。影響：このリポジトリは未使用なので作業なし。</pre><div class="invoke"><kbd>/meme-reading:nandatte</kbd></div></details>
-<div class="cardfoot"><span class="example">このリリースノート、な、なんだってー!?</span><button class="copy" type="button" data-copy="このリリースノート、な、なんだってー!?">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-developer" data-search="thread-1000 このスレッドは1000を超えました 長くなった作業を、新しいスレに移せる引き継ぎへ。 開発・引き継ぐ meme-developer このスレッドは1000を超えました。次スレ用にまとめて">
+<h3>な、なんだってー!?</h3><p>差分から、思わず二度見する変更とその実害を拾う。</p>
+<details><summary>使い方を見る</summary><p>以前と今を比べ、驚く点のうち読み手に実際に影響するものだけを拾う。最大3件。各件は「何が変わったか」と「何が困るか」を1〜2文、必要なら対処を1つ。変更の根拠と対象条件がなければ影響を断定しない。影響なしを確認できた場合はその一言で終える。煽らず、設定も変更しない。</p><pre>旧設定名が廃止。このプロジェクトでは使っているので、更新前に新しい名前へ直す必要がある。</pre><div class="invoke"><kbd>/meme-reading:nandatte</kbd></div></details>
+<div class="cardfoot"><span class="example">リリースノートに「旧設定名を削除」とある。このプロジェクトでも使ってる。な、なんだってー!?</span><button class="copy" type="button" data-copy="リリースノートに「旧設定名を削除」とある。このプロジェクトでも使ってる。な、なんだってー!?">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-developer" data-search="thread-1000 このスレッドは1000を超えました 長くなったスレから、続きに必要な情報だけを次スレ用に残す。 開発・引き継ぐ meme-developer このスレッドは1000を超えました。検索遅延の調査を次スレに引き継いで。">
 <div class="kicker"><span>02 / 開発・引き継ぐ</span><code>thread-1000</code></div>
-<h3>このスレッドは1000を超えました</h3><p>長くなった作業を、新しいスレに移せる引き継ぎへ。</p>
-<details><summary>使い方を見る</summary><p>`目的／確定したこと／未解決／次の一手／参照先` を短くまとめる。決定と提案を混ぜない。再現条件や試して失敗した手順は残す。次の一手は再開に必要な1〜3件。秘密は転記しない。新チャットを勝手に作らない。</p><pre>次の一手：既存の再現テストを実行し、取得処理だけ測る。未解決：本番での再現率。</pre><div class="invoke"><kbd>/meme-developer:thread-1000</kbd></div></details>
-<div class="cardfoot"><span class="example">このスレッドは1000を超えました。次スレ用にまとめて</span><button class="copy" type="button" data-copy="このスレッドは1000を超えました。次スレ用にまとめて">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-developer" data-search="rom-hantoshi 半年romれ 途中参加したプロジェクトのルールと前提を拾う。 開発・引き継ぐ meme-developer このリポジトリ、半年romれ">
+<h3>このスレッドは1000を超えました</h3><p>長くなったスレから、続きに必要な情報だけを次スレ用に残す。</p>
+<details><summary>使い方を見る</summary><p>次に読む人がその場で再開できるメモを作る。目的、現状、次の一手、参照先を短く。決定と提案は分け、やり直しを防ぐ再現条件や失敗した手順は必要な分だけ残す。次の一手は最大3件。参照先、担当、期限は確認できたものだけ。新規スレッドの作成や投稿はしない。</p><pre>目的：検索遅延を切り分ける。
+現状：初回だけ遅い。検索方式は維持。
+次：データ取得と検索の処理時間を別々に測る。</pre><div class="invoke"><kbd>/meme-developer:thread-1000</kbd></div></details>
+<div class="cardfoot"><span class="example">このスレッドは1000を超えました。検索遅延の調査を次スレに引き継いで。</span><button class="copy" type="button" data-copy="このスレッドは1000を超えました。検索遅延の調査を次スレに引き継いで。">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-developer" data-search="rom-hantoshi 半年romれ 新しい場でまず読む。明文化されたルールと慣習を切り分ける。 開発・引き継ぐ meme-developer このリポジトリ、半年romれ。readmeにはテスト手順がある。最近のprは小分けが多い。">
 <div class="kicker"><span>02 / 開発・引き継ぐ</span><code>rom-hantoshi</code></div>
-<h3>半年ROMれ</h3><p>途中参加したプロジェクトのルールと前提を拾う。</p>
-<details><summary>使い方を見る</summary><p>アクセスが許可された直近のREADME、プロジェクトの設定、規約、変更履歴、関連する議論を必要範囲で読む。`決まっていること／コードから推測した慣習／聞くべきこと` を分け、根拠のファイルや参照先を添える。古い記録と現状を混同しない。読むだけで変更しない。</p><pre>決定：依存バージョンはロックファイルに従う。推測：設定はプロジェクトごとに分離。確認：テスト用データの入手先。</pre><div class="invoke"><kbd>/meme-developer:rom-hantoshi</kbd></div></details>
-<div class="cardfoot"><span class="example">このリポジトリ、半年ROMれ</span><button class="copy" type="button" data-copy="このリポジトリ、半年ROMれ">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-developer" data-search="kishutsu 既出 重複・表記揺れ・別バージョンを見分ける。 開発・引き継ぐ meme-developer この新譜の候補、既出チェック">
+<h3>半年ROMれ</h3><p>新しい場でまず読む。明文化されたルールと慣習を切り分ける。</p>
+<details><summary>使い方を見る</summary><p>まず読むだけ。許可されたREADME、規約、最近の変更や議論から、従うべき明文化ルールと観察しただけの慣習を分ける。根拠を指し、作業を止める疑問だけ最後に最大2件。古い記録を現行ルールと見なさない。読むことを理由に待機したり、投稿や変更したりしない。</p><pre>明文化：READMEにテストの実行手順あり。
+慣習のように見える：最近のPRは変更を小分けにしている。</pre><div class="invoke"><kbd>/meme-developer:rom-hantoshi</kbd></div></details>
+<div class="cardfoot"><span class="example">このリポジトリ、半年ROMれ。READMEにはテスト手順がある。最近のPRは小分けが多い。</span><button class="copy" type="button" data-copy="このリポジトリ、半年ROMれ。READMEにはテスト手順がある。最近のPRは小分けが多い。">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-developer" data-search="kishutsu 既出 同じ話や項目がすでにあるかを突き止める。別版とは混ぜない。 開発・引き継ぐ meme-developer この曲、既出？ 同名の曲があるけど、動画idは別。">
 <div class="kicker"><span>02 / 開発・引き継ぐ</span><code>kishutsu</code></div>
-<h3>既出</h3><p>重複・表記揺れ・別バージョンを見分ける。</p>
-<details><summary>使い方を見る</summary><p>比較対象と範囲を先に確定。ID、表記揺れ、別名義、版・日付を照合し、`同一／別バージョン／新規候補／判定保留` に分類。検索範囲と根拠を添える。範囲の一部が取得できなければ未登録と断定しない。登録や削除はしない。</p><pre>同一：動画IDが一致。別バージョン：同名曲だが別録音。保留：公開情報で版を確定できない。</pre><div class="invoke"><kbd>/meme-developer:kishutsu</kbd></div></details>
-<div class="cardfoot"><span class="example">この新譜の候補、既出チェック</span><button class="copy" type="button" data-copy="この新譜の候補、既出チェック">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-developer" data-search="equipment-check そんな装備で大丈夫か？ 実行前に接続先・権限・空き容量・戻し方を点検。 開発・引き継ぐ meme-developer このデプロイ、そんな装備で大丈夫か？">
+<h3>既出</h3><p>同じ話や項目がすでにあるかを突き止める。別版とは混ぜない。</p>
+<details><summary>使い方を見る</summary><p>まず比較範囲を明示する。IDなどの一意キーを優先し、表記揺れ・別名義・版・日付を照合する。同一、別版、新規候補、保留のいずれかを先に出し、根拠と一致先を1〜2文で示す。名前やIDの不一致だけで別録音とは言わない。見られなかった範囲があれば未登録と断定しない。登録・削除は行わない。</p><pre>保留。同名の登録はあるが動画IDが別。別録音か、同じ音源の別投稿かはまだ分からない。</pre><div class="invoke"><kbd>/meme-developer:kishutsu</kbd></div></details>
+<div class="cardfoot"><span class="example">この曲、既出？ 同名の曲があるけど、動画IDは別。</span><button class="copy" type="button" data-copy="この曲、既出？ 同名の曲があるけど、動画IDは別。">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-developer" data-search="equipment-check そんな装備で大丈夫か？ 実行前に「この装備で進めるか」を判定し、止める理由を先に出す。 開発・引き継ぐ meme-developer 本番デプロイ、そんな装備で大丈夫か？ テストは通ったけど、接続先は未確認。">
 <div class="kicker"><span>02 / 開発・引き継ぐ</span><code>equipment-check</code></div>
-<h3>そんな装備で大丈夫か？</h3><p>実行前に接続先・権限・空き容量・戻し方を点検。</p>
-<details><summary>使い方を見る</summary><p>目的・対象・戻し方を確認し、必要な権限、容量、接続先、前提、検証手段を `確認済み／要確認／ブロッカー` に分ける。対象環境を確認せず本番と決めつけない。全必須項目が証拠つきのときだけ問題なしと答える。実行・設定変更・権限申請はしない。</p><pre>ブロッカー：接続先が本番か未確認。確認済み：ロールバック手順あり。</pre><div class="invoke"><kbd>/meme-developer:equipment-check</kbd></div></details>
-<div class="cardfoot"><span class="example">このデプロイ、そんな装備で大丈夫か？</span><button class="copy" type="button" data-copy="このデプロイ、そんな装備で大丈夫か？">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-developer" data-search="nullpo-ga ぬるぽ → ガッ null・空配列・欠損値に絞ってコードレビュー。 開発・引き継ぐ meme-developer この変更、ぬるぽガッ観点でレビューして">
+<h3>そんな装備で大丈夫か？</h3><p>実行前に「この装備で進めるか」を判定し、止める理由を先に出す。</p>
+<details><summary>使い方を見る</summary><p>依頼された作業に必要な条件だけを確認する。対象環境、権限、前提、検証手段、戻し方のうち、該当するものを根拠つきで点検。冒頭で「進めない／この条件なら進める」を伝え、足りないものは優先順で最大3件。必須条件が未確認なら大丈夫と言わない。実行や権限申請はしない。</p><pre>まだ進めない。テストは通ったけど、本番の接続先が未確認。まず接続先を照合する。</pre><div class="invoke"><kbd>/meme-developer:equipment-check</kbd></div></details>
+<div class="cardfoot"><span class="example">本番デプロイ、そんな装備で大丈夫か？ テストは通ったけど、接続先は未確認。</span><button class="copy" type="button" data-copy="本番デプロイ、そんな装備で大丈夫か？ テストは通ったけど、接続先は未確認。">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-developer" data-search="nullpo-ga ぬるぽ → ガッ 「ぬるぽ」に対応する箇所だけ、起きる条件と直し方を指摘。 開発・引き継ぐ meme-developer ぬるぽガッ観点でレビューして。検索結果が0件でも `results[0].name` を読む。">
 <div class="kicker"><span>02 / 開発・引き継ぐ</span><code>nullpo-ga</code></div>
-<h3>ぬるぽ → ガッ</h3><p>null・空配列・欠損値に絞ってコードレビュー。</p>
-<details><summary>使い方を見る</summary><p>渡されたコードから `null` `undefined` 空配列、欠損キーの分岐と想定入力を確認。実際に成立する指摘だけ `ガッ：箇所／条件／影響／修正案` で伝える。未確認は分ける。脆弱性の悪用手順や攻撃コードは作らない。</p><pre>ガッ：空配列のとき先頭要素の名前を読むと失敗。空なら空状態を表示する。</pre><div class="invoke"><kbd>/meme-developer:nullpo-ga</kbd></div></details>
-<div class="cardfoot"><span class="example">この変更、ぬるぽガッ観点でレビューして</span><button class="copy" type="button" data-copy="この変更、ぬるぽガッ観点でレビューして">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-writing" data-search="mochitsuke もちつけ 勢いで書いた返事の角だけを取る。 書く・整理する meme-writing この返事、もちつけ版にして">
+<h3>ぬるぽ → ガッ</h3><p>「ぬるぽ」に対応する箇所だけ、起きる条件と直し方を指摘。</p>
+<details><summary>使い方を見る</summary><p>対象コードで `null`、`undefined`、空配列、欠損キーが実際に問題を起こす経路だけを追う。言語に合う失敗名を使い、箇所・条件・影響と最小の修正案を1〜2文で伝える。成立する指摘がなければそう答える。無関係な一般レビューや攻撃コードは足さない。「ガッ」は指摘の目印で、人に向けない。</p><pre>ガッ：検索結果が0件だと `results[0]` が `undefined` になり、`.name` で例外。空なら先に空状態を返す。</pre><div class="invoke"><kbd>/meme-developer:nullpo-ga</kbd></div></details>
+<div class="cardfoot"><span class="example">ぬるぽガッ観点でレビューして。検索結果が0件でも `results[0].name` を読む。</span><button class="copy" type="button" data-copy="ぬるぽガッ観点でレビューして。検索結果が0件でも `results[0].name` を読む。">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-writing" data-search="mochitsuke もちつけ 勢いで書いた文の温度を下げる。要件や期限は薄めない。 書く・整理する meme-writing 「また遅れてる。確認が間に合わない。今日中に修正版の共有予定を教えて」を、もちつけ版に。">
 <div class="kicker"><span>03 / 書く・整理する</span><code>mochitsuke</code></div>
-<h3>もちつけ</h3><p>勢いで書いた返事の角だけを取る。</p>
-<details><summary>使い方を見る</summary><p>要望、事実、期限、譲れない条件は維持する。人格評価や決めつけを観測と具体的なお願いに変える。頼まれていない謝罪・約束は追加しない。修正文だけを出し、送信しない。</p><pre>現状のままだと確認が間に合いません。今日中に、修正版の共有予定を教えてください。</pre><div class="invoke"><kbd>/meme-writing:mochitsuke</kbd></div></details>
-<div class="cardfoot"><span class="example">この返事、もちつけ版にして</span><button class="copy" type="button" data-copy="この返事、もちつけ版にして">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-writing" data-search="image-first 画像も貼らずにスレ立てとな？ 不具合報告で再現に必要な材料だけを指摘。 書く・整理する meme-writing このバグ報告、画像も貼らずにスレ立てとな？">
+<h3>もちつけ</h3><p>勢いで書いた文の温度を下げる。要件や期限は薄めない。</p>
+<details><summary>使い方を見る</summary><p>観測できる事実、必要な行動、期限は残す。人格評価や意図の決めつけは落とし、事実と具体的な依頼に置き換える。勝手な謝罪や約束を足さず、相手と場に合う強さに調整する。修正文だけを返し、送信はしない。</p><pre>このままだと確認が間に合いません。今日中に、修正版をいつ共有できるか教えてください。</pre><div class="invoke"><kbd>/meme-writing:mochitsuke</kbd></div></details>
+<div class="cardfoot"><span class="example">「また遅れてる。確認が間に合わない。今日中に修正版の共有予定を教えて」を、もちつけ版に。</span><button class="copy" type="button" data-copy="「また遅れてる。確認が間に合わない。今日中に修正版の共有予定を教えて」を、もちつけ版に。">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-writing" data-search="image-first 画像も貼らずにスレ立てとな？ 話を進めるために足りない証拠だけを頼む。画像が必要とは限らない。 書く・整理する meme-writing 「保存できない」ってバグ報告、画像も貼らずにスレ立てとな？">
 <div class="kicker"><span>03 / 書く・整理する</span><code>image-first</code></div>
-<h3>画像も貼らずにスレ立てとな？</h3><p>不具合報告で再現に必要な材料だけを指摘。</p>
-<details><summary>使い方を見る</summary><p>現象、期待結果、再現手順、環境、証拠の欠けを確認し、再現に直結する質問を最大3つ。画像でしか確認できないときだけスクショを頼む。既出情報や認証情報は求めない。</p><pre>欲しい情報は2つ：エラー全文と、再現する操作順。画面全体のスクショは不要。</pre><div class="invoke"><kbd>/meme-writing:image-first</kbd></div></details>
-<div class="cardfoot"><span class="example">このバグ報告、画像も貼らずにスレ立てとな？</span><button class="copy" type="button" data-copy="このバグ報告、画像も貼らずにスレ立てとな？">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-writing" data-search="daretoku 誰得 機能案の利用者、使う場面、便益を一文にする。 書く・整理する meme-writing この機能案、誰得？">
+<h3>画像も貼らずにスレ立てとな？</h3><p>話を進めるために足りない証拠だけを頼む。画像が必要とは限らない。</p>
+<details><summary>使い方を見る</summary><p>いまある情報で再現や判断ができるなら、追加資料を求めず「この情報で進められる」と答える。不足が直接の妨げなら、最も役立つものから最大3つを具体的に聞く。見た目が争点のときだけスクショを選び、文字エラーなら本文、手順が問題なら操作順を優先する。個人情報・トークンは除いてもらい、相手を責めない。</p><pre>保存までの操作順と、表示されたエラー文を教えてください。画面全体のスクショは不要です。</pre><div class="invoke"><kbd>/meme-writing:image-first</kbd></div></details>
+<div class="cardfoot"><span class="example">「保存できない」ってバグ報告、画像も貼らずにスレ立てとな？</span><button class="copy" type="button" data-copy="「保存できない」ってバグ報告、画像も貼らずにスレ立てとな？">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-writing" data-search="daretoku 誰得 「誰が得する？」を、使う場面と減る手間が伝わる一文にする。 書く・整理する meme-writing 異常がない日のログ巡回を省く機能、誰得？ 当番が毎朝3画面を見てる。">
 <div class="kicker"><span>03 / 書く・整理する</span><code>daretoku</code></div>
-<h3>誰得</h3><p>機能案の利用者、使う場面、便益を一文にする。</p>
-<details><summary>使い方を見る</summary><p>`誰が／どんな場面で／何を減らせるか` を1文。その根拠が薄いなら仮説として書き、小さく確認できる方法を1つ。利用者を侮辱せず、便利さを断定しない。</p><pre>毎朝ログを見る当番が、異常のない日には3画面を巡回せずに済む。仮説は現行手順を見て検証する。</pre><div class="invoke"><kbd>/meme-writing:daretoku</kbd></div></details>
-<div class="cardfoot"><span class="example">この機能案、誰得？</span><button class="copy" type="button" data-copy="この機能案、誰得？">例をコピー</button></div></article>
-<article class="skill" data-pack="meme-writing" data-search="not-a-diary ここはお前の日記帳じゃねえ 散らかった作業メモを、読み手向け進捗やリリースノートに変換。 書く・整理する meme-writing これを公開向けに、ここはお前の日記帳じゃねえ方式で">
+<h3>誰得</h3><p>「誰が得する？」を、使う場面と減る手間が伝わる一文にする。</p>
+<details><summary>使い方を見る</summary><p>具体的な利用者・場面・便益を一文にする。誰が使うか不明なら、実在する需要として扱わず候補を「仮説」と書く。根拠が薄い場合に限り、確認方法を1つ添える。対象が少ないだけで価値なしと断定せず、複数ユーザー像の羅列もしない。</p><pre>毎朝ログを見る当番が、異常のない日に3画面を巡回せずに済む。</pre><div class="invoke"><kbd>/meme-writing:daretoku</kbd></div></details>
+<div class="cardfoot"><span class="example">異常がない日のログ巡回を省く機能、誰得？ 当番が毎朝3画面を見てる。</span><button class="copy" type="button" data-copy="異常がない日のログ巡回を省く機能、誰得？ 当番が毎朝3画面を見てる。">例をコピー</button></div></article>
+<article class="skill" data-pack="meme-writing" data-search="not-a-diary ここはお前の日記帳じゃねえ 個人用メモから、読み手に関係する変更・影響・必要な行動だけを残す。 書く・整理する meme-writing 「3回直して疲れた。検索の並び順が保存されるようになった」を公開向けに、ここはお前の日記帳じゃねえ方式で。">
 <div class="kicker"><span>03 / 書く・整理する</span><code>not-a-diary</code></div>
-<h3>ここはお前の日記帳じゃねえ</h3><p>散らかった作業メモを、読み手向け進捗やリリースノートに変換。</p>
-<details><summary>使い方を見る</summary><p>読み手と用途を判定し、変更事項、利用者への影響、必要な行動だけ残す。進捗では完了と予定を分離。公開向けの出力では秘密・個人情報・内部の推測を落とす。投稿はしない。</p><pre>変更：検索結果の並び順を保存するようにしました。次回アクセス時も同じ並び順で開きます。</pre><div class="invoke"><kbd>/meme-writing:not-a-diary</kbd></div></details>
-<div class="cardfoot"><span class="example">これを公開向けに、ここはお前の日記帳じゃねえ方式で</span><button class="copy" type="button" data-copy="これを公開向けに、ここはお前の日記帳じゃねえ方式で">例をコピー</button></div></article></div><p id="empty" hidden>条件に合うスキルはありません。検索語やパックを変えてみてください。</p><span class="sr" id="copy-status" role="status"></span></section></main>
+<h3>ここはお前の日記帳じゃねえ</h3><p>個人用メモから、読み手に関係する変更・影響・必要な行動だけを残す。</p>
+<details><summary>使い方を見る</summary><p>指定された読者が何を知る必要があるかで取捨選択する。変更と影響を先に、必要な行動がある場合だけ最後に添える。進捗報告なら完了・予定を混同しない。外向けなら日記的な感想、内部の推測、秘密や個人情報を落とす。指定がなければ読者向け本文だけ返し、投稿はしない。</p><pre>検索結果の並び順を保存するようにしました。次回も同じ並び順で表示されます。</pre><div class="invoke"><kbd>/meme-writing:not-a-diary</kbd></div></details>
+<div class="cardfoot"><span class="example">「3回直して疲れた。検索の並び順が保存されるようになった」を公開向けに、ここはお前の日記帳じゃねえ方式で。</span><button class="copy" type="button" data-copy="「3回直して疲れた。検索の並び順が保存されるようになった」を公開向けに、ここはお前の日記帳じゃねえ方式で。">例をコピー</button></div></article></div><p id="empty" hidden>条件に合うスキルはありません。検索語やパックを変えてみてください。</p><span class="sr" id="copy-status" role="status"></span></section></main>
 <footer class="foot"><p><strong>入れ方</strong>：ZIPを解凍して、親フォルダから使いたいクライアントのコマンドを実行。</p><p>Codex <code>codex plugin marketplace add ./imakita-marketplace</code></p><p>Claude Code <code>claude plugin marketplace add ./imakita-marketplace</code></p><p>詳しくは同梱の README。課金・外部連携・独自ツールなし。</p></footer></div>
 <script>
 let pack='all'; const buttons=[...document.querySelectorAll('[data-filter]')],search=document.querySelector('#search'),cards=[...document.querySelectorAll('.skill')];

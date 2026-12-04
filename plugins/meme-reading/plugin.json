@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "meme-reading",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "今北産業からソース確認まで、情報の洪水を乗り切る4スキル。",
   "author": {
     "name": "今北商店街"

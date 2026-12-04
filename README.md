@@ -31,6 +31,12 @@ claude plugin install meme-writing@imakita-marketplace
 
 [公式手順](https://code.claude.com/docs/en/plugins/install#add-a-marketplace)
 
+## スキルの使い分け
+
+- `今北産業` はラベルなしの短い3行。1行につき要点は1つだけで、情報が足りなければ無理に3行にしません。
+- 1点だけ掘り下げるなら `kwsk`、出典を確かめるなら `ソースはよ`、別のチャットへ引き継ぐなら `このスレッドは1000を超えました`。
+- ミームの用法は [ニコニコ大百科「今北産業」](https://dic.nicovideo.jp/a/今北産業)、[「kwsk」](https://dic.nicovideo.jp/a/kwsk)、[「ぬるぽ」](https://dic.nicovideo.jp/a/ぬるぽ) などを参考にしています。[『エルシャダイ』公式](https://elshaddai.jp/)と[講談社の『MMR』紹介](https://news.kodansha.co.jp/comics/20160316_c01)も参照。スキルの用途は仕事向けにアレンジしています。
+
 ## 構成・追加方法
 
 - `.agents/plugins/marketplace.json` はCodex用、`.claude-plugin/marketplace.json` はClaude Code用です。

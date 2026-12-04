@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "meme-developer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "次スレ、重複チェック、実行前点検。開発で使える5スキル。",
   "author": {
     "name": "今北商店街"
