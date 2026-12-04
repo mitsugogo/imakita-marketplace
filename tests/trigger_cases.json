@@ -1,0 +1,314 @@
+[
+  {
+    "skill": "imakita-sangyo",
+    "kind": "meme-request",
+    "prompt": "このスレ、今北産業で。検索が遅く、方式は据え置きで先に取得時間を測る話です。",
+    "should_trigger": true
+  },
+  {
+    "skill": "imakita-sangyo",
+    "kind": "plain-request",
+    "prompt": "会議に途中参加したので、ここまでの決定事項を3行で教えて。",
+    "should_trigger": true
+  },
+  {
+    "skill": "imakita-sangyo",
+    "kind": "meme-mention",
+    "prompt": "『今北産業』ってどこの会社が元ネタなの？",
+    "should_trigger": false
+  },
+  {
+    "skill": "imakita-sangyo",
+    "kind": "near-miss",
+    "prompt": "このスレを新人向けに背景から10分で読めるよう詳しく説明して。",
+    "should_trigger": false
+  },
+  {
+    "skill": "kwsk",
+    "kind": "meme-request",
+    "prompt": "さっきの「キャッシュを外す理由」だけkwsk。",
+    "should_trigger": true
+  },
+  {
+    "skill": "kwsk",
+    "kind": "plain-request",
+    "prompt": "さっきの2行目だけ、理由と具体例を一つずつ教えて。",
+    "should_trigger": true
+  },
+  {
+    "skill": "kwsk",
+    "kind": "meme-mention",
+    "prompt": "掲示板の『kwsk』って何の略？",
+    "should_trigger": false
+  },
+  {
+    "skill": "kwsk",
+    "kind": "near-miss",
+    "prompt": "このスレ全体の流れだけ、途中参加向けに3行でまとめて。",
+    "should_trigger": false
+  },
+  {
+    "skill": "source-hayo",
+    "kind": "meme-request",
+    "prompt": "「このAPIは無料で使える」って本当？ ソースはよ。",
+    "should_trigger": true
+  },
+  {
+    "skill": "source-hayo",
+    "kind": "plain-request",
+    "prompt": "この発表の日付を裏付ける主催者の告知を探して。",
+    "should_trigger": true
+  },
+  {
+    "skill": "source-hayo",
+    "kind": "meme-mention",
+    "prompt": "ミームとして『ソースはよ』はいつごろ使われたの？",
+    "should_trigger": false
+  },
+  {
+    "skill": "source-hayo",
+    "kind": "near-miss",
+    "prompt": "焼きそばのソースを自作したい。レシピを教えて。",
+    "should_trigger": false
+  },
+  {
+    "skill": "nandatte",
+    "kind": "meme-request",
+    "prompt": "この新旧リリースノート、な、なんだってー!? 旧設定を使う私たちに何が響く？",
+    "should_trigger": true
+  },
+  {
+    "skill": "nandatte",
+    "kind": "plain-request",
+    "prompt": "この新旧仕様の差分から、うちの運用が変わる箇所だけ教えて。",
+    "should_trigger": true
+  },
+  {
+    "skill": "nandatte",
+    "kind": "meme-mention",
+    "prompt": "『な、なんだってー!?』はどの漫画のセリフ？",
+    "should_trigger": false
+  },
+  {
+    "skill": "nandatte",
+    "kind": "near-miss",
+    "prompt": "な、なんだってー!? そのニュースは知らなかった。",
+    "should_trigger": false
+  },
+  {
+    "skill": "thread-1000",
+    "kind": "meme-request",
+    "prompt": "このスレッドは1000を超えました。次スレで作業を再開できるメモにして。",
+    "should_trigger": true
+  },
+  {
+    "skill": "thread-1000",
+    "kind": "plain-request",
+    "prompt": "続きは別チャットでやるから、目的・分かったこと・次に試すことを残して。",
+    "should_trigger": true
+  },
+  {
+    "skill": "thread-1000",
+    "kind": "meme-mention",
+    "prompt": "『このスレッドは1000を超えました』って、実際にきっちり1000で止まるの？",
+    "should_trigger": false
+  },
+  {
+    "skill": "thread-1000",
+    "kind": "near-miss",
+    "prompt": "このスレを読むだけだから、流れを短い3行で教えて。",
+    "should_trigger": false
+  },
+  {
+    "skill": "rom-hantoshi",
+    "kind": "meme-request",
+    "prompt": "このリポジトリ、半年ROMれ。READMEと最近のPRから作法だけつかんで。",
+    "should_trigger": true
+  },
+  {
+    "skill": "rom-hantoshi",
+    "kind": "plain-request",
+    "prompt": "参加したばかりなので、規約と最近の投稿を読んで明文化ルールと暗黙の慣習を分けて。",
+    "should_trigger": true
+  },
+  {
+    "skill": "rom-hantoshi",
+    "kind": "meme-mention",
+    "prompt": "『半年ROMれ』のROMって何の略？",
+    "should_trigger": false
+  },
+  {
+    "skill": "rom-hantoshi",
+    "kind": "near-miss",
+    "prompt": "チームのルールは知っているので、READMEを書き換えて。",
+    "should_trigger": false
+  },
+  {
+    "skill": "kishutsu",
+    "kind": "meme-request",
+    "prompt": "この新譜の候補、既出チェックして。",
+    "should_trigger": true
+  },
+  {
+    "skill": "kishutsu",
+    "kind": "plain-request",
+    "prompt": "この動画IDと曲名を既存一覧と照合し、同一か別版か教えて。",
+    "should_trigger": true
+  },
+  {
+    "skill": "kishutsu",
+    "kind": "meme-mention",
+    "prompt": "『既出』って『きしゅつ』と読むの？",
+    "should_trigger": false
+  },
+  {
+    "skill": "kishutsu",
+    "kind": "near-miss",
+    "prompt": "この曲のキーを耳コピして教えて。",
+    "should_trigger": false
+  },
+  {
+    "skill": "equipment-check",
+    "kind": "meme-request",
+    "prompt": "今日の本番デプロイ、そんな装備で大丈夫か？ 権限と戻し方を見て。",
+    "should_trigger": true
+  },
+  {
+    "skill": "equipment-check",
+    "kind": "plain-request",
+    "prompt": "この移行を実行する前に、進めてよいか必要条件を確認して。",
+    "should_trigger": true
+  },
+  {
+    "skill": "equipment-check",
+    "kind": "meme-mention",
+    "prompt": "『そんな装備で大丈夫か？』の次のセリフは何？",
+    "should_trigger": false
+  },
+  {
+    "skill": "equipment-check",
+    "kind": "near-miss",
+    "prompt": "このゲームで序盤に買える防具を教えて。",
+    "should_trigger": false
+  },
+  {
+    "skill": "nullpo-ga",
+    "kind": "meme-request",
+    "prompt": "この変更、ぬるぽガッ観点でレビューして。空配列の先頭を読んでる。",
+    "should_trigger": true
+  },
+  {
+    "skill": "nullpo-ga",
+    "kind": "plain-request",
+    "prompt": "この関数で入力がnullか欠損なら落ちる箇所だけ指摘して。",
+    "should_trigger": true
+  },
+  {
+    "skill": "nullpo-ga",
+    "kind": "meme-mention",
+    "prompt": "ぬるぽ。",
+    "should_trigger": false
+  },
+  {
+    "skill": "nullpo-ga",
+    "kind": "near-miss",
+    "prompt": "JavaのNullPointerExceptionという言葉の意味を初心者向けに説明して。",
+    "should_trigger": false
+  },
+  {
+    "skill": "mochitsuke",
+    "kind": "meme-request",
+    "prompt": "「また遅れてる。今日中に共有予定を教えて」をもちつけ版にして。",
+    "should_trigger": true
+  },
+  {
+    "skill": "mochitsuke",
+    "kind": "plain-request",
+    "prompt": "この催促のトゲだけ取って。期限と依頼は残して。",
+    "should_trigger": true
+  },
+  {
+    "skill": "mochitsuke",
+    "kind": "meme-mention",
+    "prompt": "『もちつけ』は『落ち着け』の誤変換？",
+    "should_trigger": false
+  },
+  {
+    "skill": "mochitsuke",
+    "kind": "near-miss",
+    "prompt": "正月用の餅のつき方を教えて。",
+    "should_trigger": false
+  },
+  {
+    "skill": "image-first",
+    "kind": "meme-request",
+    "prompt": "『保存できない』しか書いてない報告、画像も貼らずにスレ立てとな？ 何が足りない？",
+    "should_trigger": true
+  },
+  {
+    "skill": "image-first",
+    "kind": "plain-request",
+    "prompt": "このバグ報告で、再現に必要なのに欠けている情報だけ教えて。",
+    "should_trigger": true
+  },
+  {
+    "skill": "image-first",
+    "kind": "meme-mention",
+    "prompt": "『画像も貼らずにスレ立てとな？』のAAの出典は？",
+    "should_trigger": false
+  },
+  {
+    "skill": "image-first",
+    "kind": "near-miss",
+    "prompt": "新機能の紹介記事に載せるイラストを描いて。",
+    "should_trigger": false
+  },
+  {
+    "skill": "daretoku",
+    "kind": "meme-request",
+    "prompt": "異常がない日のログ巡回を省くこの機能、誰得？",
+    "should_trigger": true
+  },
+  {
+    "skill": "daretoku",
+    "kind": "plain-request",
+    "prompt": "この案の対象ユーザーと減らせる手間を一文にして。",
+    "should_trigger": true
+  },
+  {
+    "skill": "daretoku",
+    "kind": "meme-mention",
+    "prompt": "『誰得』と『俺得』ってどう違うの？",
+    "should_trigger": false
+  },
+  {
+    "skill": "daretoku",
+    "kind": "near-miss",
+    "prompt": "あの人の発言マジで誰得。",
+    "should_trigger": false
+  },
+  {
+    "skill": "not-a-diary",
+    "kind": "meme-request",
+    "prompt": "この作業メモを公開向けに。ここはお前の日記帳じゃねえ方式で頼む。",
+    "should_trigger": true
+  },
+  {
+    "skill": "not-a-diary",
+    "kind": "plain-request",
+    "prompt": "この個人メモを、利用者に必要な変更点だけのリリースノートにして。",
+    "should_trigger": true
+  },
+  {
+    "skill": "not-a-diary",
+    "kind": "meme-mention",
+    "prompt": "『ここはお前の日記帳じゃねえ』の元ネタって何？",
+    "should_trigger": false
+  },
+  {
+    "skill": "not-a-diary",
+    "kind": "near-miss",
+    "prompt": "この日記を、自分用のまま語尾だけ上品にして。",
+    "should_trigger": false
+  }
+]

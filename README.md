@@ -42,4 +42,5 @@ claude plugin install meme-writing@imakita-marketplace
 - `.agents/plugins/marketplace.json` はCodex用、`.claude-plugin/marketplace.json` はClaude Code用です。
 - 各パックの `skills/<slug>/SKILL.md` が共通のスキル本文です。パック追加時は両方の索引を更新してください。
 - `skills-data.json`、`build.py`、`catalog.template.html` が生成元です。改訂は元データを編集し、`python3 build.py` で本文とカタログを再生成します。
+- 発動条件を変更したら、`python3 -m unittest discover -s tests` で生成結果と評価ケースの網羅性を確認してください。実際の発動を試す手順は [発動テスト](tests/README.md) にあります。
 - この手順はGitHubリポジトリを登録するもので、公式のプラグインストアへの掲載とは別です。
