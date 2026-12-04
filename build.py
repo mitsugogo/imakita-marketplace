@@ -11,7 +11,7 @@ cod={"name":base,"interface":{"displayName":"今北商店街"},"plugins":[]}
 cla={"name":base,"owner":{"name":"今北商店街"},"description":"古のネットミームを日常の作業に使えるスキルとして配布する。","plugins":[]}
 for p in packs:
  pid=p['id']; local='./plugins/'+pid; folder='plugins/'+pid
- m={"name":pid,"version":"0.2.1","description":p['desc'],"author":{"name":"今北商店街"}}
+ m={"name":pid,"version":p.get("version","0.2.1"),"description":p['desc'],"author":{"name":"今北商店街"}}
  j(folder+'/plugin.json',{"$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",**m})
  j(folder+'/.codex-plugin/plugin.json',{**m,"skills":"./skills/","interface":{"displayName":p['name']}})
  j(folder+'/.claude-plugin/plugin.json',m)
@@ -57,6 +57,7 @@ claude plugin install meme-writing@imakita-marketplace
 
 - `今北産業` はラベルなしの短い3行。1行につき要点は1つだけで、情報が足りなければ無理に3行にしません。
 - 1点だけ掘り下げるなら `kwsk`、出典を確かめるなら `ソースはよ`、別のチャットへ引き継ぐなら `このスレッドは1000を超えました`。
+- AIの回答が知りたいことからずれたら `誰得？`。短くまとめるだけではなく、元の質問から考え直して答えます。
 - ミームの用法は [ニコニコ大百科「今北産業」](https://dic.nicovideo.jp/a/今北産業)、[「kwsk」](https://dic.nicovideo.jp/a/kwsk)、[「ぬるぽ」](https://dic.nicovideo.jp/a/ぬるぽ) などを参考にしています。[『エルシャダイ』公式](https://elshaddai.jp/)と[講談社の『MMR』紹介](https://news.kodansha.co.jp/comics/20160316_c01)も参照。スキルの用途は仕事向けにアレンジしています。
 
 ## 構成・追加方法

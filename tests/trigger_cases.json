@@ -266,13 +266,13 @@
   {
     "skill": "daretoku",
     "kind": "meme-request",
-    "prompt": "異常がない日のログ巡回を省くこの機能、誰得？",
+    "prompt": "「サイトに反映された？」と聞いたのに、答えがシートの更新手順ばかり。誰得？",
     "should_trigger": true
   },
   {
     "skill": "daretoku",
     "kind": "plain-request",
-    "prompt": "この案の対象ユーザーと減らせる手間を一文にして。",
+    "prompt": "いまの説明、聞きたかったことと違う。知りたいのはどう設定するかじゃなくて、設定を変える必要があるか。そこから答え直して。",
     "should_trigger": true
   },
   {
@@ -284,7 +284,7 @@
   {
     "skill": "daretoku",
     "kind": "near-miss",
-    "prompt": "あの人の発言マジで誰得。",
+    "prompt": "ログ巡回を省くこの新機能、誰得？ 誰の手間が減るのか知りたい。",
     "should_trigger": false
   },
   {
