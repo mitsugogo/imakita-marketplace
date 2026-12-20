@@ -310,5 +310,29 @@
     "kind": "near-miss",
     "prompt": "この日記を、自分用のまま語尾だけ上品にして。",
     "should_trigger": false
+  },
+  {
+    "skill": "surechi",
+    "kind": "meme-request",
+    "prompt": "検索遅延の調査スレで、次の飲み会の店を決め始めた。それスレチじゃね？",
+    "should_trigger": true
+  },
+  {
+    "skill": "surechi",
+    "kind": "plain-request",
+    "prompt": "この不具合調査でAPI利用料金の話が出たけど、原因の切り分けに必要な部分と別スレ向きの部分を分けて。",
+    "should_trigger": true
+  },
+  {
+    "skill": "surechi",
+    "kind": "meme-mention",
+    "prompt": "掲示板で「それスレチじゃね？」ってどういう意味？",
+    "should_trigger": false
+  },
+  {
+    "skill": "surechi",
+    "kind": "near-miss",
+    "prompt": "答えがスレの質問からずれてる。本来聞きたかった検索の遅さの原因を答え直して。",
+    "should_trigger": false
   }
 ]

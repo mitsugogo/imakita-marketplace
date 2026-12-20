@@ -24,9 +24,9 @@ j('.claude-plugin/marketplace.json',cla)
 short='\n'.join(f"- **{p['name']}** (`{p['id']}`)："+'、'.join(x[1] for x in p['items']) for p in packs)
 write('README.md',"""# 今北商店街
 
-古のネットミームを、日常の仕事に使える13のスキルに。CodexとClaude Codeで同じスキル本文を使います。課金・外部サービス・鍵・独自MCP・フックはありません。スキルはユーザーの許可を拡張しません。
+古のネットミームを、日常の仕事に使える%%SKILL_COUNT%%のスキルに。CodexとClaude Codeで同じスキル本文を使います。課金・外部サービス・鍵・独自MCP・フックはありません。スキルはユーザーの許可を拡張しません。
 
-"""+short+"""
+""".replace('%%SKILL_COUNT%%',str(sum(len(p['items']) for p in packs)))+short+"""
 
 `catalog.html` はブラウザで直接開けるカタログです。
 
@@ -58,6 +58,7 @@ claude plugin install meme-writing@imakita-marketplace
 - `今北産業` はラベルなしの短い3行。1行につき要点は1つだけで、情報が足りなければ無理に3行にしません。
 - 1点だけ掘り下げるなら `kwsk`、出典を確かめるなら `ソースはよ`、別のチャットへ引き継ぐなら `このスレッドは1000を超えました`。
 - AIの回答が知りたいことからずれたら `誰得？`。短くまとめるだけではなく、元の質問から考え直して答えます。
+- スレの本題と別件を分けたいなら `それスレチじゃね？`。本題に必要な補足は残します。
 - ミームの用法は [ニコニコ大百科「今北産業」](https://dic.nicovideo.jp/a/今北産業)、[「kwsk」](https://dic.nicovideo.jp/a/kwsk)、[「ぬるぽ」](https://dic.nicovideo.jp/a/ぬるぽ) などを参考にしています。[『エルシャダイ』公式](https://elshaddai.jp/)と[講談社の『MMR』紹介](https://news.kodansha.co.jp/comics/20160316_c01)も参照。スキルの用途は仕事向けにアレンジしています。
 
 ## 構成・追加方法
@@ -79,7 +80,7 @@ for i,p in enumerate(packs):
 <details><summary>使い方を見る</summary><p>{esc(body)}</p><pre>{esc(example.replace(chr(92)+'n',chr(10)))}</pre><div class="invoke"><kbd>/{p['id']}:{slug}</kbd></div></details>
 <div class="cardfoot"><span class="example">{esc(prompt)}</span><button class="copy" type="button" data-copy="{esc(prompt)}">例をコピー</button></div></article>""")
 tmpl=(r/'catalog.template.html').read_text()
-data=tmpl.replace('%%CARDS%%','\n'.join(cards))
+data=tmpl.replace('%%SKILL_COUNT%%',str(len(cards))).replace('%%CARDS%%','\n'.join(cards))
 write('catalog.html',data.replace('%%DOWNLOAD%%','<p class="local-note">同梱の README に、クライアントごとの導入手順があります。</p>'))
 write('dist/index.html',data.replace('%%DOWNLOAD%%','<a class="download" href="imakita-marketplace.zip" download>ZIPをダウンロード</a>'))
 with zipfile.ZipFile(r/'dist/imakita-marketplace.zip','w',zipfile.ZIP_DEFLATED) as z:
