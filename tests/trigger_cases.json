@@ -314,13 +314,13 @@
   {
     "skill": "surechi",
     "kind": "meme-request",
-    "prompt": "検索遅延の調査スレで、次の飲み会の店を決め始めた。それスレチじゃね？",
+    "prompt": "ここは通知の不具合を直すスレ。AIが別チャットの検索画面の改修を始めた。それスレチじゃね？",
     "should_trigger": true
   },
   {
     "skill": "surechi",
     "kind": "plain-request",
-    "prompt": "この不具合調査でAPI利用料金の話が出たけど、原因の切り分けに必要な部分と別スレ向きの部分を分けて。",
+    "prompt": "いま頼んだのはカレンダーの確認。別セッションの配信予約を進めてるみたいだから、対象を取り違えてないか確認して。",
     "should_trigger": true
   },
   {
@@ -332,7 +332,7 @@
   {
     "skill": "surechi",
     "kind": "near-miss",
-    "prompt": "答えがスレの質問からずれてる。本来聞きたかった検索の遅さの原因を答え直して。",
+    "prompt": "相談スレで参加者がランチの話を始めた。それスレチじゃね？ 人同士の会話を整理したい。",
     "should_trigger": false
   }
 ]
